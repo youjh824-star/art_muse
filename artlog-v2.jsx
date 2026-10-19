@@ -4310,10 +4310,10 @@ const UpgradePage = ({ onBack, plan, isMaster }) => {
 };
 
 const STATUS_BTN_CFG = [
-  {status:"present",label:"출석",bg:"#E8F5E9",color:"#2E7D32"},
+  {status:"present",label:"등원",bg:"#E8F5E9",color:"#2E7D32"},
+  {status:"checkout",label:"하원",bg:"#E3F2FD",color:"#1565C0"},
   {status:"late",label:"지각",bg:"#FFF8E1",color:"#F57F17"},
   {status:"absent",label:"결석",bg:"#FFEBEE",color:"#C62828"},
-  {status:"checkout",label:"하원",bg:"#E3F2FD",color:"#1565C0"},
 ];
 
 const AdminAttendanceTab=({students,attendanceRecords,academyId,classTimes})=>{
